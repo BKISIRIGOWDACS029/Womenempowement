@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women Empowerment & Cyber Security Awareness</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* --------------------
+           GLOBAL STYLES
+        --------------------- */
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #f4f0ff;
+            color: #333;
+            overflow-x: hidden;
+        }
+        header {
+            background: #6a0dad;
+            padding: 20px;
+            color: white;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        nav {
+            background: #8a2be2;
+            display: flex;
+            justify-content: center;
+            padding: 10px;
+        }
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        /* --------------------
+           SECTION STYLES
+        --------------------- */
+        section {
+            padding: 60px;
+            text-align: center;
+        }
+        h2 {
+            font-size: 32px;
+            color: #6a0dad;
+            margin-bottom: 25px;
+        }
+        p {
+            font-size: 18px;
+            width: 80%;
+            margin: auto;
+            line-height: 1.6;
+        }
+
+        /* --------------------
+           MYSTERY BOX
+        --------------------- */
+        #mystery-box {
+            width: 200px;
+            height: 200px;
+            margin: 40px auto;
+            cursor: pointer;
+            transition: transform .4s ease;
+        }
+        #mystery-box:hover {
+            transform: scale(1.1);
+        }
+        #mystery-box img {
+            width: 100%;
+        }
+
+        /* Popup Surprise */
+        #mystery-popup {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,.7);
+            display: none;
+            justify-content: center;
+            align-items: center;
+        }
+        #mystery-popup .content {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            width: 300px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(0,0,0,.3);
+        }
+        #mystery-popup button {
+            background: #8a2be2;
+            color: white;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        /* --------------------
+           CONTACT FORM
+        --------------------- */
+        form {
+            width: 50%;
+            margin: 40px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 0 25px rgba(0,0,0,0.1);
+        }
+        label {
+            font-weight: 600;
+            display: block;
+            margin-top: 15px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            border-radius: 10px;
+            border: 1px solid #bbb;
+        }
+        button.btn-submit {
+            background: #6a0dad;
+            color: white;
+            border: none;
+            padding: 15px 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+        button.btn-submit:hover {
+            background: #8a2be2;
+        }
+
+        /* --------------------
+           BOTTLE CHATBOT
+        --------------------- */
+        .chatbot-bottle {
+            height: 110px;
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            cursor: pointer;
+            animation: float 3s ease-in-out infinite;
+            z-index: 99999;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-12px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .chat-container {
+            display: none;
+            position: fixed;
+            bottom: 150px;
+            right: 30px;
+            width: 320px;
+            height: 420px;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+            border-radius: 20px;
+            padding: 20px;
+            z-index: 999999;
+        }
+
+        .chat-messages {
+            height: 300px;
+            overflow-y: auto;
+            margin-bottom: 10px;
+            border-radius: 10px;
+            background: #f8f4ff;
+            padding: 10px;
+        }
+
+        .msg {
+            padding: 10px;
+            margin: 5px 0;
+            border-radius: 10px;
+            width: 85%;
+            font-size: 14px;
+        }
+        .user-msg { background: #e0d1ff; text-align: right; margin-left: 40px; }
+        .bot-msg { background: #c6a5ff; text-align: left; margin-right: 40px; }
+
+        #chat-input {
+            width: 100%;
+            padding: 10px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>Women Empowerment & Cyber Security Awareness</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#digital">Digital Empowerment</a>
+    <a href="#cyber">Cyber Security</a>
+    <a href="#mystery">Mystery Box</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-------------------------- HOME SECTION -------------------------->
+<section id="home">
+    <h2>Welcome</h2>
+    <p>Our platform empowers women through digital literacy, cybersecurity awareness, and confidence-building learning modules.</p>
+</section>
+
+<!-------------------- MYSTERY BOX SECTION --------------------->
+<section id="mystery">
+    <h2>Digital Mystery Box</h2>
+    <p>Click the box to unlock a secret Cyber Safety Tip 👀</p>
+
+    <div id="mystery-box">
+        <img src="mystery.png" alt="Mystery Box">
+    </div>
+</section>
+
+<!-- Popup Surprise -->
+<div id="mystery-popup">
+    <div class="content">
+        <h3>🎉 Surprise Tip!</h3>
+        <p id="randomTip"></p>
+        <button onclick="closeMystery()">Close</button>
+    </div>
+</div>
+
+<!------------------------ CONTACT FORM -------------------------->
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <form action="process-contact.php" method="POST">
+        <label>Name</label>
+        <input type="text" name="name" required>
+
+        <label>Email</label>
+        <input type="email" name="email" required>
+
+        <label>Message</label>
+        <textarea name="message" rows="5" required></textarea>
+
+        <button class="btn-submit">Send Message</button>
+    </form>
+</section>
+
+<!----------------------- BOTTLE CHATBOT -------------------------->
+<img src="bottle.png" class="chatbot-bottle" onclick="toggleChat()">
+
+<div class="chat-container" id="chat-container">
+    <div class="chat-messages" id="chat-messages"></div>
+    <input type="text" id="chat-input" placeholder="Ask Something..." onkeydown="if(event.key==='Enter'){sendMessage()}">
+</div>
+
+<script>
+/* --------------------------
+   MYSTERY BOX LOGIC
+---------------------------*/
+const tips = [
+    "Use strong passwords with symbols!",
+    "Never share OTP with anyone.",
+    "Enable 2-step verification everywhere.",
+    "Check website URLs before entering details.",
+    "Do not click unknown links.",
+    "Keep your phone locked at all times."
+];
+
+document.getElementById("mystery-box").onclick = () => {
+    let random = tips[Math.floor(Math.random() * tips.length)];
+    document.getElementById("randomTip").innerText = random;
+    document.getElementById("mystery-popup").style.display = "flex";
+};
+
+function closeMystery() {
+    document.getElementById("mystery-popup").style.display = "none";
+}
+
+/* --------------------------
+   CHATBOT LOGIC
+---------------------------*/
+function toggleChat() {
+    let box = document.getElementById("chat-container");
+    box.style.display = box.style.display === "none" ? "block" : "none";
+}
+
+function sendMessage() {
+    let input = document.getElementById("chat-input");
+    let messages = document.getElementById("chat-messages");
+
+    if (input.value.trim() === "") return;
+
+    // User message
+    messages.innerHTML += <div class="msg user-msg">${input.value}</div>;
+
+    // Bot reply
+    let reply = "I’m here to help! Ask anything about safety, empowerment, or cyber security.";
+
+    setTimeout(() => {
+        messages.innerHTML += <div class="msg bot-msg">${reply}</div>;
+        messages.scrollTop = messages.scrollHeight;
+    }, 700);
+
+    input.value = "";
+}
+</script>
+
+</body>
+</html>
